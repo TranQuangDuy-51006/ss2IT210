@@ -1,9 +1,8 @@
-package SS2.b1;
+package SS2.b1.config;
 
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
 
 public class MyWebAppInitializer extends AbstractAnnotationConfigDispatcherServletInitializer {
-
     @Override
     protected Class<?>[] getRootConfigClasses() {
         return null;
@@ -14,7 +13,7 @@ public class MyWebAppInitializer extends AbstractAnnotationConfigDispatcherServl
         return new Class<?>[] { WebConfig.class };
     }
 
-    // ✅ FIX: bắt toàn bộ request
+    // LỖI ở đây
     @Override
     protected String[] getServletMappings() {
         return new String[] { "/" };

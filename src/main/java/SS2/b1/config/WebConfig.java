@@ -1,4 +1,4 @@
-package SS2.b1;
+package SS2.b1.config;
 
 
 import org.springframework.context.annotation.Bean;
@@ -10,7 +10,7 @@ import org.springframework.web.servlet.view.InternalResourceViewResolver;
 @Configuration
 @EnableWebMvc
 
-// ✅ FIX: scan đúng package chứa Controller
+// scan đúng package chứa Controller
 @ComponentScan(basePackages = "SS2.b1")
 public class WebConfig {
 
